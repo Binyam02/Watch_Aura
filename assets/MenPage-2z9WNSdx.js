@@ -1,0 +1,1 @@
+import{t as e}from"./index-BRT-w-Xp.js";import{t}from"./SEO-zbVlI9FR.js";import{t as n}from"./men-C7T8aSm1.js";var r=e(),i=()=>(0,r.jsxs)(`main`,{children:[(0,r.jsx)(t,{title:`Men's Collection`,description:`Explore AURA's exclusive collection of luxury men's watches. Precision engineering meets timeless masculine style.`,canonical:`/men`}),(0,r.jsx)(n,{})]});export{i as default};
